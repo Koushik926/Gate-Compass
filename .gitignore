@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+# But keep the example file
+!.env.example
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Database
+*.db
+*.sqlite3
+*.sql
+# But keep sample database if needed for demo
+!gate_compass.db
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Frontend build
+/frontend/build
+/frontend/dist
+
+# ML Models
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+/ml_models/saved_models/
+/ml_models/checkpoints/
+
+# Data files
+/data/uploads/
+/data/processed/*.csv
+# Keep sample question papers for demo
+# /data/raw/question_papers/*.json
+/data/textbooks/*.pdf
+/data/textbooks/*.epub
+
+# Vector database
+/rag_chatbot/chroma_db/
+/rag_chatbot/vector_store/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
+temp/

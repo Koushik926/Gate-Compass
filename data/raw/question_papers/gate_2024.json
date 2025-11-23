@@ -1,0 +1,406 @@
+{
+  "year": 2024,
+  "exam_date": "2024-02-03",
+  "questions": [
+    {
+      "question_number": "1",
+      "subject": "DSA",
+      "topic": "Arrays",
+      "subtopic": "Array Operations",
+      "question_text": "What is the time complexity of accessing an element in an array by index?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(n)",
+        "C": "O(log n)",
+        "D": "O(n²)"
+      },
+      "correct_answer": "A",
+      "explanation": "Array elements are stored in contiguous memory locations. Accessing an element by index requires calculating the memory address using the formula: base_address + (index * element_size), which is a constant time operation.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Cormen - Introduction to Algorithms, Chapter 2"
+    },
+    {
+      "question_number": "2",
+      "subject": "DSA",
+      "topic": "Binary Search Trees",
+      "subtopic": "BST Operations",
+      "question_text": "In a binary search tree, what is the worst-case time complexity for searching an element when the tree is skewed?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(log n)",
+        "C": "O(n)",
+        "D": "O(n log n)"
+      },
+      "correct_answer": "C",
+      "explanation": "In a skewed binary search tree (either left-skewed or right-skewed), all nodes are arranged in a single line, making it essentially a linked list. Therefore, searching requires O(n) time in the worst case.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Cormen - Introduction to Algorithms, Chapter 12"
+    },
+    {
+      "question_number": "3",
+      "subject": "DSA",
+      "topic": "Sorting Algorithms",
+      "subtopic": "Quick Sort",
+      "question_text": "What is the average-case time complexity of Quick Sort?",
+      "options": {
+        "A": "O(n)",
+        "B": "O(n log n)",
+        "C": "O(n²)",
+        "D": "O(log n)"
+      },
+      "correct_answer": "B",
+      "explanation": "Quick Sort has an average-case time complexity of O(n log n) when the pivot divides the array into roughly equal halves. The recurrence relation T(n) = 2T(n/2) + O(n) resolves to O(n log n).",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Cormen - Introduction to Algorithms, Chapter 7"
+    },
+    {
+      "question_number": "4",
+      "subject": "OS",
+      "topic": "Process Scheduling",
+      "subtopic": "CPU Scheduling Algorithms",
+      "question_text": "Which CPU scheduling algorithm may cause starvation of processes?",
+      "options": {
+        "A": "First-Come, First-Served (FCFS)",
+        "B": "Round Robin",
+        "C": "Shortest Job First (SJF)",
+        "D": "Multilevel Feedback Queue"
+      },
+      "correct_answer": "C",
+      "explanation": "Shortest Job First (SJF) scheduling can cause starvation because if short processes keep arriving, long processes may never get CPU time. This is known as the convoy effect or starvation problem.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Galvin - Operating System Concepts, Chapter 5"
+    },
+    {
+      "question_number": "5",
+      "subject": "OS",
+      "topic": "Deadlock",
+      "subtopic": "Deadlock Conditions",
+      "question_text": "How many conditions must hold simultaneously for a deadlock to occur?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_answer": "C",
+      "explanation": "Four conditions must hold simultaneously for a deadlock: 1) Mutual Exclusion, 2) Hold and Wait, 3) No Preemption, and 4) Circular Wait. All four conditions are necessary for deadlock to occur.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Galvin - Operating System Concepts, Chapter 7"
+    },
+    {
+      "question_number": "6",
+      "subject": "OS",
+      "topic": "Memory Management",
+      "subtopic": "Page Replacement",
+      "question_text": "Consider a system with 3 page frames. The page reference string is: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. Using FIFO page replacement, how many page faults occur?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "12"
+      },
+      "correct_answer": "A",
+      "explanation": "With FIFO replacement and 3 frames: Initial empty frames cause 3 faults (1,2,3). Then 4 replaces 1, 5 replaces 2, 3 is already present, 4 replaces 3, and 5 is already present. Total: 9 page faults.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "hard",
+      "question_type": "MCQ",
+      "reference": "Galvin - Operating System Concepts, Chapter 9"
+    },
+    {
+      "question_number": "7",
+      "subject": "DBMS",
+      "topic": "Normalization",
+      "subtopic": "Normal Forms",
+      "question_text": "A relation is in BCNF if and only if:",
+      "options": {
+        "A": "Every determinant is a candidate key",
+        "B": "No partial dependencies exist",
+        "C": "No transitive dependencies exist",
+        "D": "All attributes are atomic"
+      },
+      "correct_answer": "A",
+      "explanation": "Boyce-Codd Normal Form (BCNF) requires that for every functional dependency X → Y, X must be a superkey. In simpler terms, every determinant must be a candidate key.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Korth - Database System Concepts, Chapter 8"
+    },
+    {
+      "question_number": "8",
+      "subject": "DBMS",
+      "topic": "Transactions",
+      "subtopic": "ACID Properties",
+      "question_text": "Which ACID property ensures that a transaction is treated as a single unit of operation?",
+      "options": {
+        "A": "Atomicity",
+        "B": "Consistency",
+        "C": "Isolation",
+        "D": "Durability"
+      },
+      "correct_answer": "A",
+      "explanation": "Atomicity ensures that a transaction is treated as a single, indivisible unit. Either all operations of the transaction are executed, or none are. There is no partial execution.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Korth - Database System Concepts, Chapter 14"
+    },
+    {
+      "question_number": "9",
+      "subject": "CN",
+      "topic": "Network Layer",
+      "subtopic": "IP Addressing",
+      "question_text": "What is the subnet mask for a Class C network with 6 subnets?",
+      "options": {
+        "A": "255.255.255.192",
+        "B": "255.255.255.224",
+        "C": "255.255.255.240",
+        "D": "255.255.255.248"
+      },
+      "correct_answer": "B",
+      "explanation": "To create 6 subnets, we need at least 3 bits (2³ = 8 ≥ 6). For Class C, default mask is 255.255.255.0. Adding 3 bits gives 255.255.255.224 (11100000 in binary).",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "hard",
+      "question_type": "MCQ",
+      "reference": "Tanenbaum - Computer Networks, Chapter 5"
+    },
+    {
+      "question_number": "10",
+      "subject": "CN",
+      "topic": "Transport Layer",
+      "subtopic": "TCP vs UDP",
+      "question_text": "Which protocol provides connection-oriented, reliable data transfer?",
+      "options": {
+        "A": "UDP",
+        "B": "TCP",
+        "C": "IP",
+        "D": "ICMP"
+      },
+      "correct_answer": "B",
+      "explanation": "TCP (Transmission Control Protocol) is connection-oriented and provides reliable, ordered delivery of data. It uses acknowledgments, retransmissions, and flow control to ensure reliability.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Tanenbaum - Computer Networks, Chapter 6"
+    },
+    {
+      "question_number": "11",
+      "subject": "CO",
+      "topic": "Cache Memory",
+      "subtopic": "Cache Mapping",
+      "question_text": "In a direct-mapped cache, if a memory address has 32 bits, cache has 1024 blocks, and block size is 16 bytes, how many bits are used for the tag?",
+      "options": {
+        "A": "18",
+        "B": "20",
+        "C": "22",
+        "D": "24"
+      },
+      "correct_answer": "A",
+      "explanation": "Offset bits = log₂(16) = 4, Index bits = log₂(1024) = 10, Tag bits = 32 - 10 - 4 = 18 bits.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Patterson & Hennessy - Computer Organization and Design, Chapter 5"
+    },
+    {
+      "question_number": "12",
+      "subject": "CO",
+      "topic": "Pipelining",
+      "subtopic": "Pipeline Hazards",
+      "question_text": "Which type of hazard occurs when an instruction depends on the result of a previous instruction?",
+      "options": {
+        "A": "Structural hazard",
+        "B": "Data hazard",
+        "C": "Control hazard",
+        "D": "Resource hazard"
+      },
+      "correct_answer": "B",
+      "explanation": "Data hazard (also called pipeline stall) occurs when an instruction depends on the result of a previous instruction that hasn't completed yet. This creates a Read-After-Write (RAW) dependency.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Patterson & Hennessy - Computer Organization and Design, Chapter 4"
+    },
+    {
+      "question_number": "13",
+      "subject": "TOC",
+      "topic": "Regular Languages",
+      "subtopic": "Regular Expressions",
+      "question_text": "Which of the following languages is NOT regular?",
+      "options": {
+        "A": "Set of all strings with equal number of 0s and 1s",
+        "B": "Set of all strings starting with 01",
+        "C": "Set of all strings of length divisible by 3",
+        "D": "Set of all strings ending with 10"
+      },
+      "correct_answer": "A",
+      "explanation": "A language requiring counting (like equal 0s and 1s) needs a stack/memory, making it context-free but not regular. Regular languages can't count unbounded items due to finite state machine limitations.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Hopcroft & Ullman - Theory of Computation, Chapter 3"
+    },
+    {
+      "question_number": "14",
+      "subject": "TOC",
+      "topic": "Context-Free Grammars",
+      "subtopic": "Parse Trees",
+      "question_text": "A grammar is ambiguous if:",
+      "options": {
+        "A": "It generates an infinite language",
+        "B": "Some string has more than one parse tree",
+        "C": "It has left recursion",
+        "D": "It is context-sensitive"
+      },
+      "correct_answer": "B",
+      "explanation": "A grammar is ambiguous if there exists at least one string in the language that has two or more distinct parse trees (or leftmost/rightmost derivations).",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Hopcroft & Ullman - Theory of Computation, Chapter 5"
+    },
+    {
+      "question_number": "15",
+      "subject": "DM",
+      "topic": "Graph Theory",
+      "subtopic": "Trees",
+      "question_text": "A tree with n vertices has how many edges?",
+      "options": {
+        "A": "n",
+        "B": "n - 1",
+        "C": "n + 1",
+        "D": "2n"
+      },
+      "correct_answer": "B",
+      "explanation": "A tree is a connected acyclic graph. By definition, a tree with n vertices always has exactly n-1 edges. This is a fundamental property of trees.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Rosen - Discrete Mathematics, Chapter 11"
+    },
+    {
+      "question_number": "16",
+      "subject": "DM",
+      "topic": "Combinatorics",
+      "subtopic": "Permutations and Combinations",
+      "question_text": "In how many ways can 5 books be arranged on a shelf?",
+      "options": {
+        "A": "24",
+        "B": "60",
+        "C": "120",
+        "D": "720"
+      },
+      "correct_answer": "C",
+      "explanation": "This is a permutation problem. The number of ways to arrange n distinct objects is n!. For 5 books: 5! = 5 × 4 × 3 × 2 × 1 = 120.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Rosen - Discrete Mathematics, Chapter 6"
+    },
+    {
+      "question_number": "17",
+      "subject": "GA",
+      "topic": "Verbal Ability",
+      "subtopic": "Synonyms",
+      "question_text": "Choose the word most similar in meaning to 'ELOQUENT':",
+      "options": {
+        "A": "Silent",
+        "B": "Fluent",
+        "C": "Awkward",
+        "D": "Hesitant"
+      },
+      "correct_answer": "B",
+      "explanation": "Eloquent means fluent or persuasive in speaking or writing. Fluent is the closest synonym among the options.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "General Aptitude"
+    },
+    {
+      "question_number": "18",
+      "subject": "GA",
+      "topic": "Quantitative Aptitude",
+      "subtopic": "Percentages",
+      "question_text": "If the price of an item increases by 20% and then decreases by 20%, the net change in price is:",
+      "options": {
+        "A": "No change",
+        "B": "4% decrease",
+        "C": "4% increase",
+        "D": "2% decrease"
+      },
+      "correct_answer": "B",
+      "explanation": "Let original price = 100. After 20% increase: 120. After 20% decrease on 120: 120 - 24 = 96. Net change = 100 - 96 = 4% decrease.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "General Aptitude"
+    },
+    {
+      "question_number": "19",
+      "subject": "DLD",
+      "topic": "Boolean Algebra",
+      "subtopic": "Simplification",
+      "question_text": "Simplify: AB + A'C + BC",
+      "options": {
+        "A": "AB + A'C",
+        "B": "AB + BC",
+        "C": "A'C + BC",
+        "D": "AB + A'C + BC"
+      },
+      "correct_answer": "A",
+      "explanation": "Using consensus theorem: XY + X'Z + YZ = XY + X'Z. Here X=A, Y=B, Z=C, so AB + A'C + BC simplifies to AB + A'C.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Mano - Digital Logic Design, Chapter 2"
+    },
+    {
+      "question_number": "20",
+      "subject": "DLD",
+      "topic": "Sequential Circuits",
+      "subtopic": "Flip-Flops",
+      "question_text": "How many flip-flops are required to construct a modulo-16 counter?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_answer": "C",
+      "explanation": "A modulo-N counter requires ⌈log₂(N)⌉ flip-flops. For modulo-16: log₂(16) = 4, so 4 flip-flops are required.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Mano - Digital Logic Design, Chapter 6"
+    }
+  ]
+}

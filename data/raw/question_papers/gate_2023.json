@@ -1,0 +1,306 @@
+{
+  "year": 2023,
+  "exam_date": "2023-02-04",
+  "questions": [
+    {
+      "question_number": "1",
+      "subject": "DSA",
+      "topic": "Linked Lists",
+      "subtopic": "Singly Linked List",
+      "question_text": "What is the time complexity of inserting a node at the beginning of a singly linked list?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(n)",
+        "C": "O(log n)",
+        "D": "O(n²)"
+      },
+      "correct_answer": "A",
+      "explanation": "Inserting at the beginning requires creating a new node, setting its next pointer to the current head, and updating the head pointer. All operations take constant time O(1).",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Cormen - Introduction to Algorithms, Chapter 10"
+    },
+    {
+      "question_number": "2",
+      "subject": "DSA",
+      "topic": "Hashing",
+      "subtopic": "Hash Functions",
+      "question_text": "In a hash table with chaining, what is the average-case time complexity for search operations when load factor is α?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(α)",
+        "C": "O(1 + α)",
+        "D": "O(n)"
+      },
+      "correct_answer": "C",
+      "explanation": "With chaining, the average search time is O(1 + α), where α = n/m (n = number of elements, m = table size). The 1 represents hash computation, and α represents average chain length.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Cormen - Introduction to Algorithms, Chapter 11"
+    },
+    {
+      "question_number": "3",
+      "subject": "DSA",
+      "topic": "Graphs",
+      "subtopic": "Graph Traversal",
+      "question_text": "Which graph traversal algorithm uses a queue data structure?",
+      "options": {
+        "A": "Depth-First Search",
+        "B": "Breadth-First Search",
+        "C": "Dijkstra's Algorithm",
+        "D": "Prim's Algorithm"
+      },
+      "correct_answer": "B",
+      "explanation": "Breadth-First Search (BFS) uses a queue to maintain the order of vertices to be visited, exploring all neighbors at the current level before moving to the next level.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Cormen - Introduction to Algorithms, Chapter 22"
+    },
+    {
+      "question_number": "4",
+      "subject": "OS",
+      "topic": "Synchronization",
+      "subtopic": "Semaphores",
+      "question_text": "What is the primary difference between a binary semaphore and a mutex?",
+      "options": {
+        "A": "Binary semaphore can only be 0 or 1, mutex can be any integer",
+        "B": "Mutex has ownership, binary semaphore does not",
+        "C": "Binary semaphore is faster than mutex",
+        "D": "There is no difference"
+      },
+      "correct_answer": "B",
+      "explanation": "A mutex has ownership - only the thread that locked it can unlock it. A binary semaphore can be signaled by any thread, making it more flexible but less safe for mutual exclusion.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "hard",
+      "question_type": "MCQ",
+      "reference": "Galvin - Operating System Concepts, Chapter 6"
+    },
+    {
+      "question_number": "5",
+      "subject": "OS",
+      "topic": "Virtual Memory",
+      "subtopic": "Page Replacement",
+      "question_text": "Which page replacement algorithm suffers from Belady's anomaly?",
+      "options": {
+        "A": "LRU",
+        "B": "FIFO",
+        "C": "Optimal",
+        "D": "LFU"
+      },
+      "correct_answer": "B",
+      "explanation": "Belady's anomaly is a phenomenon where increasing the number of page frames results in more page faults. FIFO algorithm can exhibit this anomaly, while stack-based algorithms like LRU and Optimal do not.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Galvin - Operating System Concepts, Chapter 9"
+    },
+    {
+      "question_number": "6",
+      "subject": "DBMS",
+      "topic": "SQL",
+      "subtopic": "Queries",
+      "question_text": "Which SQL clause is used to filter groups created by GROUP BY?",
+      "options": {
+        "A": "WHERE",
+        "B": "HAVING",
+        "C": "FILTER",
+        "D": "GROUP"
+      },
+      "correct_answer": "B",
+      "explanation": "HAVING clause is used to filter groups after they're created by GROUP BY. WHERE filters rows before grouping, while HAVING filters groups after grouping and aggregation.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Korth - Database System Concepts, Chapter 3"
+    },
+    {
+      "question_number": "7",
+      "subject": "DBMS",
+      "topic": "Indexing",
+      "subtopic": "B-Trees",
+      "question_text": "In a B+ tree of order m, what is the maximum number of children a non-root internal node can have?",
+      "options": {
+        "A": "m",
+        "B": "m - 1",
+        "C": "m + 1",
+        "D": "2m"
+      },
+      "correct_answer": "A",
+      "explanation": "In a B+ tree of order m, each internal node (except root) can have at most m children. The root can have 2 to m children.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Korth - Database System Concepts, Chapter 11"
+    },
+    {
+      "question_number": "8",
+      "subject": "CN",
+      "topic": "Data Link Layer",
+      "subtopic": "Error Detection",
+      "question_text": "Which error detection method can detect all burst errors of length k or less?",
+      "options": {
+        "A": "Parity check",
+        "B": "Checksum",
+        "C": "CRC with polynomial of degree k",
+        "D": "Hamming code"
+      },
+      "correct_answer": "C",
+      "explanation": "A CRC with a polynomial of degree k can detect all burst errors of length k or less. This is one of the key properties that makes CRC effective for error detection.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "hard",
+      "question_type": "MCQ",
+      "reference": "Tanenbaum - Computer Networks, Chapter 3"
+    },
+    {
+      "question_number": "9",
+      "subject": "CN",
+      "topic": "Routing Algorithms",
+      "subtopic": "Distance Vector",
+      "question_text": "What problem does the Bellman-Ford algorithm solve in distance-vector routing?",
+      "options": {
+        "A": "Count to infinity",
+        "B": "Routing loops",
+        "C": "Shortest path computation",
+        "D": "Link state flooding"
+      },
+      "correct_answer": "C",
+      "explanation": "The Bellman-Ford algorithm computes shortest paths from a source to all other vertices, even with negative edge weights. It forms the basis of distance-vector routing protocols like RIP.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Tanenbaum - Computer Networks, Chapter 5"
+    },
+    {
+      "question_number": "10",
+      "subject": "CO",
+      "topic": "Instruction Set Architecture",
+      "subtopic": "Addressing Modes",
+      "question_text": "In which addressing mode is the operand part of the instruction itself?",
+      "options": {
+        "A": "Immediate",
+        "B": "Direct",
+        "C": "Indirect",
+        "D": "Register"
+      },
+      "correct_answer": "A",
+      "explanation": "In immediate addressing mode, the operand value is directly specified in the instruction itself. Example: ADD R1, #5 where #5 is the immediate value.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Patterson & Hennessy - Computer Organization and Design, Chapter 2"
+    },
+    {
+      "question_number": "11",
+      "subject": "TOC",
+      "topic": "Finite Automata",
+      "subtopic": "DFA vs NFA",
+      "question_text": "What is the maximum number of states in a DFA equivalent to an NFA with n states?",
+      "options": {
+        "A": "n",
+        "B": "n²",
+        "C": "2ⁿ",
+        "D": "n!"
+      },
+      "correct_answer": "C",
+      "explanation": "The subset construction algorithm converts an NFA to a DFA. In the worst case, each state in the DFA corresponds to a subset of NFA states, giving 2ⁿ possible states.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Hopcroft & Ullman - Theory of Computation, Chapter 2"
+    },
+    {
+      "question_number": "12",
+      "subject": "TOC",
+      "topic": "Turing Machines",
+      "subtopic": "Computability",
+      "question_text": "Which of the following problems is undecidable?",
+      "options": {
+        "A": "Whether a given regular expression matches a string",
+        "B": "Whether a given CFG is ambiguous",
+        "C": "Whether two DFAs are equivalent",
+        "D": "Whether a string belongs to a regular language"
+      },
+      "correct_answer": "B",
+      "explanation": "The problem of determining whether a context-free grammar is ambiguous is undecidable. There is no algorithm that can always determine if a CFG is ambiguous.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "hard",
+      "question_type": "MCQ",
+      "reference": "Hopcroft & Ullman - Theory of Computation, Chapter 9"
+    },
+    {
+      "question_number": "13",
+      "subject": "DM",
+      "topic": "Set Theory",
+      "subtopic": "Relations",
+      "question_text": "A relation R on a set A is called an equivalence relation if it is:",
+      "options": {
+        "A": "Reflexive and symmetric",
+        "B": "Reflexive and transitive",
+        "C": "Symmetric and transitive",
+        "D": "Reflexive, symmetric, and transitive"
+      },
+      "correct_answer": "D",
+      "explanation": "An equivalence relation must satisfy all three properties: reflexive (aRa), symmetric (aRb → bRa), and transitive (aRb ∧ bRc → aRc).",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Rosen - Discrete Mathematics, Chapter 9"
+    },
+    {
+      "question_number": "14",
+      "subject": "DM",
+      "topic": "Graph Theory",
+      "subtopic": "Eulerian Graphs",
+      "question_text": "An undirected graph has an Eulerian circuit if and only if:",
+      "options": {
+        "A": "All vertices have even degree",
+        "B": "All vertices have odd degree",
+        "C": "Exactly two vertices have odd degree",
+        "D": "The graph is connected"
+      },
+      "correct_answer": "A",
+      "explanation": "An undirected connected graph has an Eulerian circuit (visiting every edge exactly once and returning to start) if and only if all vertices have even degree.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Rosen - Discrete Mathematics, Chapter 10"
+    },
+    {
+      "question_number": "15",
+      "subject": "GA",
+      "topic": "Logical Reasoning",
+      "subtopic": "Syllogisms",
+      "question_text": "All cats are animals. Some animals are dogs. Therefore:",
+      "options": {
+        "A": "Some cats are dogs",
+        "B": "No cats are dogs",
+        "C": "All dogs are cats",
+        "D": "None of the above can be concluded"
+      },
+      "correct_answer": "D",
+      "explanation": "From the given premises, we cannot definitively conclude any of the first three options. The relationship between cats and dogs cannot be determined from these statements alone.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "General Aptitude"
+    }
+  ]
+}

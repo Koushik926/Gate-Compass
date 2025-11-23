@@ -1,0 +1,306 @@
+{
+  "year": 2022,
+  "exam_date": "2022-02-12",
+  "questions": [
+    {
+      "question_number": "1",
+      "subject": "DSA",
+      "topic": "Stacks",
+      "subtopic": "Stack Operations",
+      "question_text": "What is the postfix equivalent of the infix expression: A + B * C?",
+      "options": {
+        "A": "ABC*+",
+        "B": "AB+C*",
+        "C": "ABC+*",
+        "D": "A+BC*"
+      },
+      "correct_answer": "A",
+      "explanation": "Using operator precedence: * has higher precedence than +. So B*C is evaluated first, then added to A. Postfix: A B C * +",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Cormen - Introduction to Algorithms, Chapter 10"
+    },
+    {
+      "question_number": "2",
+      "subject": "DSA",
+      "topic": "Heaps",
+      "subtopic": "Heap Operations",
+      "question_text": "What is the time complexity of building a heap from an unsorted array of n elements?",
+      "options": {
+        "A": "O(n)",
+        "B": "O(n log n)",
+        "C": "O(log n)",
+        "D": "O(n²)"
+      },
+      "correct_answer": "A",
+      "explanation": "Using bottom-up heapify, building a heap takes O(n) time, not O(n log n). This is because most elements are near the bottom and require few operations.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "hard",
+      "question_type": "MCQ",
+      "reference": "Cormen - Introduction to Algorithms, Chapter 6"
+    },
+    {
+      "question_number": "3",
+      "subject": "OS",
+      "topic": "Disk Scheduling",
+      "subtopic": "Scheduling Algorithms",
+      "question_text": "Which disk scheduling algorithm provides the best throughput but may cause starvation?",
+      "options": {
+        "A": "FCFS",
+        "B": "SSTF",
+        "C": "SCAN",
+        "D": "C-SCAN"
+      },
+      "correct_answer": "B",
+      "explanation": "Shortest Seek Time First (SSTF) provides better throughput by minimizing seek time, but requests far from the head may starve. SCAN and C-SCAN prevent starvation.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Galvin - Operating System Concepts, Chapter 10"
+    },
+    {
+      "question_number": "4",
+      "subject": "OS",
+      "topic": "File Systems",
+      "subtopic": "File Allocation",
+      "question_text": "Which file allocation method suffers from external fragmentation?",
+      "options": {
+        "A": "Contiguous allocation",
+        "B": "Linked allocation",
+        "C": "Indexed allocation",
+        "D": "None of the above"
+      },
+      "correct_answer": "A",
+      "explanation": "Contiguous allocation can lead to external fragmentation as files are deleted and free spaces become scattered. Linked and indexed allocation don't suffer from external fragmentation.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Galvin - Operating System Concepts, Chapter 11"
+    },
+    {
+      "question_number": "5",
+      "subject": "DBMS",
+      "topic": "Concurrency Control",
+      "subtopic": "Locking Protocols",
+      "question_text": "In two-phase locking, when can a transaction release locks?",
+      "options": {
+        "A": "Anytime during execution",
+        "B": "Only in the shrinking phase",
+        "C": "Only in the growing phase",
+        "D": "Only at commit time"
+      },
+      "correct_answer": "B",
+      "explanation": "Two-phase locking has two phases: growing (acquire locks) and shrinking (release locks). Once a transaction releases any lock, it enters shrinking phase and cannot acquire new locks.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Korth - Database System Concepts, Chapter 15"
+    },
+    {
+      "question_number": "6",
+      "subject": "DBMS",
+      "topic": "Query Optimization",
+      "subtopic": "Join Operations",
+      "question_text": "Which join algorithm is most efficient when one relation is much smaller than the other?",
+      "options": {
+        "A": "Nested loop join",
+        "B": "Hash join",
+        "C": "Merge join",
+        "D": "Index nested loop join"
+      },
+      "correct_answer": "D",
+      "explanation": "Index nested loop join is efficient when one relation is small and the other has an index. The small relation drives the loop, using the index on the larger relation for lookups.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "hard",
+      "question_type": "MCQ",
+      "reference": "Korth - Database System Concepts, Chapter 12"
+    },
+    {
+      "question_number": "7",
+      "subject": "CN",
+      "topic": "Application Layer",
+      "subtopic": "HTTP",
+      "question_text": "Which HTTP method is idempotent but not safe?",
+      "options": {
+        "A": "GET",
+        "B": "POST",
+        "C": "PUT",
+        "D": "CONNECT"
+      },
+      "correct_answer": "C",
+      "explanation": "PUT is idempotent (multiple identical requests have the same effect as one) but not safe (it modifies server state). GET is both safe and idempotent.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Tanenbaum - Computer Networks, Chapter 7"
+    },
+    {
+      "question_number": "8",
+      "subject": "CN",
+      "topic": "Network Security",
+      "subtopic": "Cryptography",
+      "question_text": "In public key cryptography, which key is used for encryption?",
+      "options": {
+        "A": "Private key",
+        "B": "Public key",
+        "C": "Session key",
+        "D": "Either public or private"
+      },
+      "correct_answer": "B",
+      "explanation": "In public key cryptography, the sender uses the receiver's public key for encryption. Only the receiver's private key can decrypt the message, ensuring confidentiality.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Tanenbaum - Computer Networks, Chapter 8"
+    },
+    {
+      "question_number": "9",
+      "subject": "CO",
+      "topic": "Floating Point",
+      "subtopic": "IEEE 754",
+      "question_text": "In IEEE 754 single-precision format, how many bits are used for the mantissa?",
+      "options": {
+        "A": "8",
+        "B": "23",
+        "C": "24",
+        "D": "32"
+      },
+      "correct_answer": "B",
+      "explanation": "IEEE 754 single-precision (32-bit) format uses: 1 bit for sign, 8 bits for exponent, and 23 bits for mantissa (with an implicit leading 1, giving 24-bit precision).",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Patterson & Hennessy - Computer Organization and Design, Chapter 3"
+    },
+    {
+      "question_number": "10",
+      "subject": "TOC",
+      "topic": "Pumping Lemma",
+      "subtopic": "Regular Languages",
+      "question_text": "The pumping lemma for regular languages is used to:",
+      "options": {
+        "A": "Prove a language is regular",
+        "B": "Prove a language is not regular",
+        "C": "Generate strings in a language",
+        "D": "Minimize a DFA"
+      },
+      "correct_answer": "B",
+      "explanation": "The pumping lemma provides a necessary condition for regular languages. It's used to prove that a language is NOT regular by showing it violates the lemma. It cannot prove a language IS regular.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Hopcroft & Ullman - Theory of Computation, Chapter 4"
+    },
+    {
+      "question_number": "11",
+      "subject": "DM",
+      "topic": "Propositional Logic",
+      "subtopic": "Logical Equivalence",
+      "question_text": "Which of the following is equivalent to ¬(P ∨ Q)?",
+      "options": {
+        "A": "¬P ∧ ¬Q",
+        "B": "¬P ∨ ¬Q",
+        "C": "P ∧ Q",
+        "D": "P ∨ Q"
+      },
+      "correct_answer": "A",
+      "explanation": "This is De Morgan's Law: ¬(P ∨ Q) ≡ ¬P ∧ ¬Q. The negation of a disjunction is the conjunction of the negations.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Rosen - Discrete Mathematics, Chapter 1"
+    },
+    {
+      "question_number": "12",
+      "subject": "DLD",
+      "topic": "Karnaugh Maps",
+      "subtopic": "Minimization",
+      "question_text": "A 4-variable K-map has how many cells?",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "16",
+        "D": "32"
+      },
+      "correct_answer": "C",
+      "explanation": "A K-map with n variables has 2ⁿ cells. For 4 variables: 2⁴ = 16 cells arranged in a 4x4 grid.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Mano - Digital Logic Design, Chapter 3"
+    },
+    {
+      "question_number": "13",
+      "subject": "GA",
+      "topic": "Numerical Ability",
+      "subtopic": "Ratios",
+      "question_text": "If A:B = 2:3 and B:C = 4:5, what is A:C?",
+      "options": {
+        "A": "2:5",
+        "B": "6:5",
+        "C": "8:15",
+        "D": "3:4"
+      },
+      "correct_answer": "C",
+      "explanation": "Make B equal in both ratios. A:B = 8:12 (multiply by 4), B:C = 12:15 (multiply by 3). Therefore A:C = 8:15.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "General Aptitude"
+    },
+    {
+      "question_number": "14",
+      "subject": "CD",
+      "topic": "Parsing",
+      "subtopic": "LL Parsing",
+      "question_text": "Which of the following grammars can be parsed using LL(1)?",
+      "options": {
+        "A": "Left-recursive grammars",
+        "B": "Ambiguous grammars",
+        "C": "Grammars with left-factored productions",
+        "D": "All context-free grammars"
+      },
+      "correct_answer": "C",
+      "explanation": "LL(1) parsers require grammars that are left-factored (no common prefixes), non-left-recursive, and unambiguous. Left recursion and ambiguity prevent LL(1) parsing.",
+      "marks": 2,
+      "negative_marks": 0.66,
+      "difficulty": "medium",
+      "question_type": "MCQ",
+      "reference": "Aho - Compilers: Principles, Techniques, and Tools, Chapter 4"
+    },
+    {
+      "question_number": "15",
+      "subject": "PL",
+      "topic": "Programming Paradigms",
+      "subtopic": "Functional Programming",
+      "question_text": "Which feature is characteristic of pure functional programming?",
+      "options": {
+        "A": "Mutable state",
+        "B": "Side effects",
+        "C": "Immutability",
+        "D": "Object-oriented design"
+      },
+      "correct_answer": "C",
+      "explanation": "Pure functional programming emphasizes immutability - data cannot be modified after creation. This eliminates side effects and makes programs easier to reason about and parallelize.",
+      "marks": 1,
+      "negative_marks": 0.33,
+      "difficulty": "easy",
+      "question_type": "MCQ",
+      "reference": "Programming Languages Concepts"
+    }
+  ]
+}
